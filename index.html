@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matglädje – Enkla och goda recept</title>
+    <style>
+        /* Grundläggande styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #faf8f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Sidhuvud och meny */
+        header {
+            background-color: #d9534f;
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background-color: #c9302c;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Huvudinnehåll */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        /* Receptkort */
+        .recept-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .recept-kort {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+
+        .recept-kort:hover {
+            transform: translateY(-5px);
+        }
+
+        .recept-kort img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .recept-info {
+            padding: 20px;
+        }
+
+        .recept-info h3 {
+            margin-top: 0;
+            color: #d9534f;
+        }
+
+        .tid {
+            font-size: 0.9em;
+            color: #777;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Sidfot */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Matglädje i Köket</h1>
+        <p>Inspiration och enkla recept för både vardag och fest</p>
+    </header>
+
+    <nav>
+        <a href="#hem">Hem</a>
+        <a href="#recept">Recept</a>
+        <a href="#tips">Kökstips</a>
+        <a href="#om">Om oss</a>
+    </nav>
+
+    <div class="container">
+        <section id="hem" class="intro">
+            <h2>Välkommen till köket!</h2>
+            <p>Här samlar vi våra absoluta favoritrecept som är enkla att laga från grunden. Oavsett om du är nybörjare eller van hemmakock hoppas vi att du hittar något gott att laga idag.</p>
+        </section>
+
+        <section id="recept">
+            <h2>Populära recept just nu</h2>
+            <div class="recept-grid">
+                
+                <!-- Recept 1 -->
+                <article class="recept-kort">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=600&q=80" alt="Krämig pasta">
+                    <div class="recept-info">
+                        <h3>Krämig vitlökspasta</h3>
+                        <span class="tid">⏱️ 20 minuter | 🍽️ 4 portioner</span>
+                        <p>En snabb och smakrik pasta med vitlök, parmesan, färsk spenat och en skvätt grädde. Perfekt för stressiga vardagskvällar.</p>
+                    </div>
+                </article>
+
+                <!-- Recept 2 -->
+                <article class="recept-kort">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Fräsch sallad">
+                    <div class="recept-info">
+                        <h3>Ugnsrostad rotfruktssallad</h3>
+                        <span class="tid">⏱️ 40 minuter | 🍽️ 4 portioner</span>
+                        <p>Färgglada morötter, rödbetor och sötpotatis rostade i ugn med timjan, toppade med fetaost och valnötter.</p>
+                    </div>
+                </article>
+
+                <!-- Recept 3 -->
+                <article class="recept-kort">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="Hemgjord pizza">
+                    <div class="recept-info">
+                        <h3>Hemgjord napolitansk pizza</h3>
+                        <span class="tid">⏱️ 60 minuter | 🍽️ 2 pizzor</span>
+                        <p>Krispig botten med hemlagad tomatsås, mozzarella och färsk basilika. Lika god som på pizzerian!</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="tips" style="margin-top: 40px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+            <h2>Veckans kökstips</h2>
+            <p><strong>Salta pastavattnet ordentligt:</strong> Använd ungefär 1–1,5 matsked salt per liter vatten. Vattnet ska smaka som Medelhavet – det är enda chansen att ge själva pastan smak!</p>
+        </section>
+    </div>
+
+    <footer id="om">
+        <p>&copy; 2026 Matglädje i Köket. Skapad med kärlek för god mat.</p>
+    </footer>
+
+</body>
+</html>
